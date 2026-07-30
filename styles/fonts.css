@@ -23,6 +23,10 @@ tooltip label {
 #custom-left_div,
 #custom-left_inv,
 #custom-right_div,
-#custom-right_inv {
+#custom-right_inv,
+#custom-left_div label,
+#custom-left_inv label,
+#custom-right_div label,
+#custom-right_inv label {
 	font-size: 22px;
 }
