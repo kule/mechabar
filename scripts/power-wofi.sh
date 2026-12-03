@@ -16,7 +16,7 @@ case "$choice" in
 
     "Logout")
         if [ "$(confirm 'Logout?')" = "Yes" ]; then
-            hyprctl dispatch exit
+            hyprctl dispatch 'hl.dsp.exit()'
         fi
         ;;
 
