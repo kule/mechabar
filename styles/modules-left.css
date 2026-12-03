@@ -2,6 +2,8 @@
     Workspaces
 ----------------*/
 
+#custom-left_div.1,
+#custom-right_div.1,
 #custom-left_div.1 label,
 #custom-right_div.1 label {
   color: @workspaces;

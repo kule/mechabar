@@ -20,7 +20,7 @@
 	background-color: @outline;
 }
 #waybar > box {
-	margin: 4px;
+	margin: 4px 4px 0;
 	background-color: @main-bg;
 }
 

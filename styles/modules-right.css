@@ -10,6 +10,7 @@
     Volume
 ------------*/
 
+#custom-left_div.6,
 #custom-left_div.6 label {
   color: @volume;
 }
@@ -22,6 +23,7 @@
     Brightness
 ----------------*/
 
+#custom-left_div.7,
 #custom-left_div.7 label {
   background-color: @volume;
   color: @backlight;
@@ -34,6 +36,7 @@
     Battery
 -------------*/
 
+#custom-left_div.8,
 #custom-left_div.8 label {
   background-color: @backlight;
   color: @battery;
@@ -41,6 +44,7 @@
 #battery {
   background-color: @battery;
 }
+#custom-left_inv.2,
 #custom-left_inv.2 label {
   color: @battery;
 }
