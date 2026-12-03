@@ -13,7 +13,7 @@
 	"include": [
 		// modules-left
 		"~/.config/waybar/modules/custom/tray_drawer.jsonc",
-		"~/.config/waybar/modules/hyprland/workspaces/home.jsonc",
+		//"~/.config/waybar/modules/hyprland/workspaces/home.jsonc",
 		"~/.config/waybar/modules/hyprland/workspaces/work.jsonc",
 		"~/.config/waybar/modules/hyprland/window.jsonc",
 
@@ -23,7 +23,7 @@
 		"~/.config/waybar/modules/memory.jsonc",
 		"~/.config/waybar/modules/cpu.jsonc",
 		"~/.config/waybar/modules/custom/distro.jsonc",
-		"~/.config/waybar/modules/idle_inhibitor.jsonc",
+		"~/.config/waybar/modules/custom/idle_inhibitor.jsonc",
 		"~/.config/waybar/modules/clock.jsonc",
 		"~/.config/waybar/modules/network.jsonc",
 		"~/.config/waybar/modules/bluetooth.jsonc",
@@ -69,7 +69,7 @@
 		"custom/distro",
 		"custom/right_div#2",
 		"custom/right_inv#1",
-		"idle_inhibitor",
+		"custom/idle_inhibitor",
 		"clock#time",
 		"custom/right_div#3",
 		"clock#date",

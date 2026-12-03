@@ -1,5 +1,5 @@
 #custom-trigger:hover,
-#idle_inhibitor:hover,
+#custom-idle_inhibitor:hover,
 #clock.date:hover,
 #network:hover,
 #bluetooth:hover,
@@ -11,7 +11,7 @@
 }
 
 /* inactive state */
-#idle_inhibitor.deactivated,
+#custom-idle_inhibitor.deactivated,
 #mpris.paused,
 #pulseaudio.output.muted,
 #pulseaudio.input.source-muted,
